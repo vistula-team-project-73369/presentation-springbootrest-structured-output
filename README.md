@@ -1,6 +1,6 @@
 # Building a Spring Boot REST Application with AI Structured Output and Prompt Engineering
 
-> **Submitted by:** Mykyta Yevchuk (`73369`)  
+> **Submitted by:** Bagdan Sialitski (`71669`)  
 > **Course:** Team Project – Faculty of Computer Engineering (Vistula University)  
 > **Track:** Basic Track (Theoretical Technical Presentation — 40+ minutes, no runnable application required)  
 > **Combined Topics:** **A11** – Spring Boot: Building a Complete REST Application + **A21** – [AI] Structured Output and Prompt Engineering
